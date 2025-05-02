@@ -8,3 +8,5 @@
 
 
 creating serializers for all models for converting python objects to JSON or XML format for API responses and ApI requests(deserialization)
+
+created Api viewsets for performing CRUD operations automatically
